@@ -1,5 +1,10 @@
 # VEA — Variant Effect Audit（变异效应审计）
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-11 · 22 次提交 · **审计工具族**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 RIA 家族**第五层**：对变异效应预测器（pLM / 结构 / 进化 / 经典）做**独立、可复算、预注册**的第三方审计。**不训练模型、不重跑打分**——用官方公开的逐 assay / 逐蛋白性能表 + 一手临床基率，执行 RIA 核心四硬规则。
 
 ## 已出结论（Under Suspicion，可翻案）
