@@ -34,6 +34,10 @@ python clinvar_ppv2.py              # ClinVar 基率 + PPV/NRR 网格 + AUC 退�
 ## 合规
 Apache-2.0（本审计代码/文档）。第三方模型/数据库按各自条款署名引用；AlphaMissense 数据为 **CC BY-NC-SA（仅非商业研究）**。不复制权重、不冒充发现。
 
+## License
+
+本项目以 [Apache License 2.0](LICENSE) 授权，版权行见 [LICENSE](LICENSE)；该文件为 Apache-2.0 标准全文，未对条款作任何修改。第三方署名与各自条款见 [NOTICE](NOTICE)。
+
 ## 🔗 关联项目（千界花园）
 
 | 项目 | 关系 |
