@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-11 · 22 次提交 · **审计工具族**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/sylva-vea/commits/main) · **审计工具族**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 RIA 家族**第五层**：对变异效应预测器（pLM / 结构 / 进化 / 经典）做**独立、可复算、预注册**的第三方审计。**不训练模型、不重跑打分**——用官方公开的逐 assay / 逐蛋白性能表 + 一手临床基率，执行 RIA 核心四硬规则。
 
@@ -42,11 +42,11 @@ Apache-2.0（本审计代码/文档）。第三方模型/数据库按各自条�
 
 | 项目 | 关系 |
 |---|---|
-| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 母工程 |
-| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 证据格式 |
+| [TOE-SYLVA](https://github.com/YIMENGLAOSHI/TOE-SYLVA) | 母工程 |
+| [evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema) | 证据格式 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
