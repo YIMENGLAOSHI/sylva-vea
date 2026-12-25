@@ -1,3 +1,18 @@
+---
+title: "变异效应预测器临床可用性的独立可证伪审计：基准判别力、真实基率与阳性预测值的系统性偏离"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "变异效应预测"
+  - "蛋白语言模型"
+  - "阳性预测值"
+  - "基率"
+  - "富集偏倚"
+  - "可证伪"
+  - "研究诚信评估"
+---
 # 变异效应预测器临床可用性的独立可证伪审计：基准判别力、真实基率与阳性预测值的系统性偏离
 
 **Independent falsifiable audit of variant effect predictors: systematic divergence between benchmark discrimination, real-world prevalence, and positive predictive value**

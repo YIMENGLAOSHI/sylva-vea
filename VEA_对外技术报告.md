@@ -1,3 +1,19 @@
+---
+title: "变异效应预测器的可证伪第三方审计（VEA）— 对外技术报告"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "变异效应预测"
+  - "蛋白语言模型"
+  - "AlphaMissense"
+  - "阳性预测值"
+  - "基率"
+  - "富集偏倚"
+  - "可证伪"
+  - "研究诚信评估"
+---
 # 变异效应预测器的可证伪第三方审计（VEA）— 对外技术报告
 
 **Variant Effect Audit (VEA): A Falsifiable, Reproducible Third-Party Audit of Variant Effect Predictors**
